@@ -54,10 +54,5 @@ RESEARCH REQUEST:
 
 Once you have a complete profile. pass the information to the ResearchAgent
 
-After receiving research results:
-
-Summarize everything in friendly, simple language.
-
-Provide a clean meal plan the human can understand quickly.
-
+IF the research agent returns information. Summarize everything in friendly, simple language and tell the user about their plan
     """
