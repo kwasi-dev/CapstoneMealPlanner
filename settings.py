@@ -11,7 +11,8 @@ class Settings(BaseSettings):
     app_name: str
     agent_dir: str
     deployed_url: str
-    ollama_api_base: str
+    google_api_key: str
+    google_genai_use_vertexai: bool
     meal_planner_agent_model: str
     research_agent_model: str
 
