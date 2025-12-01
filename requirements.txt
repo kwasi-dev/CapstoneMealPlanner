@@ -1,0 +1,6 @@
+asyncio
+fastapi
+google-adk
+litellm
+pydantic_settings
+uvicorn
