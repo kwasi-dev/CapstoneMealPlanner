@@ -1,5 +1,5 @@
 asyncio
-fastapi
+fastapi[standard]
 google-adk
 litellm
 pydantic_settings
